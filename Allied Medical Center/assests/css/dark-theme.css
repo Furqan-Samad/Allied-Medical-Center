@@ -1,0 +1,55 @@
+/* dark-theme.css - Dark mode styles */
+[data-theme="dark"] {
+    --bg-primary: #1a1a2e;
+    --bg-secondary: #16213e;
+    --text-primary: #eeeeee;
+    --text-secondary: #a8a8a8;
+    --card-bg: #0f3460;
+    --border-color: #e94560;
+    --sidebar-bg: #0f3460;
+    --table-header: #16213e;
+}
+
+[data-theme="dark"] body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .sidebar {
+    background: var(--sidebar-bg);
+}
+
+[data-theme="dark"] .card,
+[data-theme="dark"] .form-container,
+[data-theme="dark"] .modal-content {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .table thead th {
+    background: var(--table-header);
+    color: white;
+}
+
+[data-theme="dark"] .stat-card,
+[data-theme="dark"] .room-card {
+    background: var(--card-bg);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select {
+    background: #2a2a3e;
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+[data-theme="dark"] .alert-info {
+    background: #0f3460;
+    color: #a8d8ff;
+    border-color: #e94560;
+}
+
+[data-theme="dark"] .text-muted {
+    color: #a8a8a8 !important;
+}
